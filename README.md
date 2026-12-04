@@ -58,15 +58,5 @@
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
 </div>
 -->
-
----
-
-### ✍️ Frase dev do dia
-
-<div align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
 </div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:0E8F46,100:063D2A&height=120&section=footer" alt="Rodapé" width="100%"/>
