@@ -44,6 +44,21 @@
 
 
 ---
+###
+
+<div data-importer="socials" align="center">
+</div>
+
+###
+
+<p data-importer="text" align="left">Hello World!!</p>
+
+###
+
+
+
+
+
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=souldiogo&theme=dark&hide_border=true&background=0D1117&ring=2BE06B&fire=2BE06B&currStreakLabel=2BE06B" alt="Sequência de contribuições"/>
