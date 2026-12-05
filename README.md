@@ -11,8 +11,6 @@
 
 ## Sobre mim
 
-Olá! Sou **Marcos Diogo**, desenvolvedor web e entusiasta de tecnologia.
-
 - Desenvolvendo projetos pessoais e evoluindo a cada commit.
 - Estudando desenvolvimento web, análise de dados e Inteligência Artificial.
 - Explorando novas tecnologias, automações e soluções.
