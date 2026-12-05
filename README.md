@@ -60,31 +60,5 @@ Olá! Sou **Marcos Diogo**, desenvolvedor web e entusiasta de tecnologia.
   <img src="https://streak-stats.demolab.com?user=souldiogo&theme=dark&hide_border=true&background=0D1117&ring=00BFFF&fire=2BE06B&currStreakLabel=00BFFF" alt="Sequência de contribuições" />
 </div>
 
----
-
-<h2 align="center">Onde me encontrar</h2>
-
-<div align="center">
-
-  <a href="https://souldiogo.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfólio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00BFFF" alt="Portfólio">
-  </a>
-
-  <a href="https://www.linkedin.com/in/marcosccastro/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00BFFF" alt="LinkedIn">
-  </a>
-
-  <a href="https://github.com/souldiogo">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-
-</div>
-
-<br>
-
-<div align="center">
-  <sub>Aprender, construir e evoluir.</sub>
-</div>
-
 <!-- RODAPÉ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:0E8F46,100:063D2A&height=120&section=footer" alt="Rodapé" width="100%">
