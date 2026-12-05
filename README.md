@@ -11,36 +11,37 @@
 - Objetivo: transformar estudo em projetos reais
 ---
 
+
 ## Tecnologias & Ferramentas
 
 #### Desenvolvimento Front-end
 
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+<img height="35" alt="HTML5" src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26">
+<img height="35" alt="CSS3" src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6">
+<img height="35" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
 
 #### Desenvolvimento Back-end
 
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
-![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=node.js&logoColor=5FA04E)
+<img height="35" alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB">
+<img height="35" alt="PHP" src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4">
+<img height="35" alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=node.js&logoColor=5FA04E">
 
 #### Banco de Dados
 
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+<img height="35" alt="MySQL" src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1">
+<img height="35" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1">
 
 #### Ciência e Análise de Dados
 
-![R](https://img.shields.io/badge/R-161B22?style=for-the-badge&logo=r&logoColor=276DC3)
-![Anaconda](https://img.shields.io/badge/Anaconda-161B22?style=for-the-badge&logo=anaconda&logoColor=44A833)
+<img height="35" alt="R" src="https://img.shields.io/badge/R-161B22?style=for-the-badge&logo=r&logoColor=276DC3">
+<img height="35" alt="Anaconda" src="https://img.shields.io/badge/Anaconda-161B22?style=for-the-badge&logo=anaconda&logoColor=44A833">
 
 #### Ferramentas de Desenvolvimento
 
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logoColor=007ACC)
-![Terminal](https://img.shields.io/badge/Terminal-161B22?style=for-the-badge&logo=windowsterminal&logoColor=FFFFFF)
+<img height="35" alt="Git" src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032">
+<img height="35" alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF">
+<img height="35" alt="VS Code" src="https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logoColor=007ACC">
+<img height="35" alt="Terminal" src="https://img.shields.io/badge/Terminal-161B22?style=for-the-badge&logo=windowsterminal&logoColor=FFFFFF">
 
 ---
 
