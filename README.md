@@ -12,41 +12,35 @@
 ---
 
 
+<h1 data-importer="text" align="center">Tecnologias & Ferramentas</h1>
 
-## Tecnologias & Ferramentas
-
-#### Desenvolvimento Front-end
-
-<img height="45" alt="HTML5" src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26">
-<img height="45" alt="CSS3" src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6">
-<img height="45" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-
-#### Desenvolvimento Back-end
-
-<img height="45" alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB">
-<img height="45" alt="PHP" src="https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4">
-<img height="45" alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=node.js&logoColor=5FA04E">
-
-#### Banco de Dados
-
-<img height="45" alt="MySQL" src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1">
-<img height="45" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1">
-
-#### Ciência e Análise de Dados
-
-<img height="45" alt="R" src="https://img.shields.io/badge/R-161B22?style=for-the-badge&logo=r&logoColor=276DC3">
-<img height="45" alt="Anaconda" src="https://img.shields.io/badge/Anaconda-161B22?style=for-the-badge&logo=anaconda&logoColor=44A833">
-
-#### Ferramentas de Desenvolvimento
-
-<img height="45" alt="Git" src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032">
-<img height="45" alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF">
-<img height="45" alt="VS Code" src="https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logoColor=007ACC">
-<img height="45" alt="Terminal" src="https://img.shields.io/badge/Terminal-161B22?style=for-the-badge&logo=windowsterminal&logoColor=FFFFFF">
-
----
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="60" alt="php logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="60" alt="r logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="60" alt="anaconda logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
+</div>
 
 
+<div data-importer="socials" align="center">
+</div>
 
 
 
