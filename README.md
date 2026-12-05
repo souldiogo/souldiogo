@@ -1,6 +1,6 @@
 
 <!-- BANNER -->
-<img src="https://github.com/souldiogo/souldiogo/blob/7d4c6d1a973c1f5c0208ced9af0c35bebff77fdc/banner-Github.jpeg" width="100%" alt="Banner Marcos Diogo">
+<img src="https://github.com/souldiogo/souldiogo/blob/cc6af1220dfce8c5fa4d89ccbbe5ff6ad8943a5e/banner-Github.png" width="100%" alt="Banner Marcos Diogo">
 
 <!-- TEXTO ANIMADO -->
 <div align="center">
