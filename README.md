@@ -54,17 +54,6 @@ Olá! Sou **Marcos Diogo**, desenvolvedor web e entusiasta de tecnologia.
 
 ---
 
-<h2 align="center">Projetos</h2>
-
-| Projeto | Descrição |
-| :--- | :--- |
-| [Portfólio Pessoal](https://souldiogo.github.io/Portfolio/) | Meu espaço profissional, conhecimentos e projetos. |
-| [Clube dos Achadinhos](https://clubedosachadinhos.ct.ws/) | Plataforma de produtos afiliados desenvolvida com PHP e MySQL. |
-| Conversor de Arquivos | Ferramenta para conversão de arquivos. |
-| FITZONE | Projeto web voltado ao universo fitness. |
-
----
-
 <h2 align="center">Atividade no GitHub</h2>
 
 <div align="center">
