@@ -5,10 +5,10 @@
 </div>
 
 ---
-## 💫 Sobre mim
-- 📌 Criando **projetos pessoais** para evoluir a cada commit
-- 🌱 Estudando **desenvolvimento web**, **análise de dados** e **Inteligência Artificial**
-- 🎯 Objetivo: transformar estudo em projetos reais
+## Sobre mim
+- Criando **projetos pessoais** para evoluir a cada commit
+- Estudando **desenvolvimento web**, **análise de dados** e **Inteligência Artificial**
+- Objetivo: transformar estudo em projetos reais
 ---
 
 ## Tecnologias & Ferramentas
@@ -45,7 +45,7 @@
 ---
 
 
-## 📊 Estatísticas do GitHub
+## Estatísticas do GitHub
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=souldiogo&theme=dark&hide_border=true&background=0D1117&ring=2BE06B&fire=2BE06B&currStreakLabel=2BE06B" alt="Sequência de contribuições"/>
@@ -53,7 +53,7 @@
 
 ---
 
-<!--## 📫 Vamos conversar?
+<!--## Vamos conversar?
 
 <div align="center">
 
